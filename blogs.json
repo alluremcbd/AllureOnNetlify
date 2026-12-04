@@ -3,6 +3,16 @@
 
   "posts": [
       {
+      "slug": "eyeliner-three-styles",
+      "title": "The Eyeliner Edit: Three Ways to Define the Eye",
+      "Publish Date": "2026-12-05",
+      "published": true,
+      "tag": "Eyeliner Techniques",
+      "excerpt": "Classic upper eyeliner, lash enhancement, and lower eyeliner. Three quietly different styles, one goal: eyes that look open, defined and rested without the daily pencil. How each style looks, who it suits, and how to choose.",
+      "image": "https://static.wixstatic.com/media/7a2894_372619e1591b48b18d4284ef87ac1245~mv2.jpg",
+      "date": "December 2026"
+    },
+      {
       "slug": "lip-blush-tattoo-guide",
       "title": "Everything You Need to Know Before Booking Lip Blush",
       "Publish Date": "2026-08-26",
